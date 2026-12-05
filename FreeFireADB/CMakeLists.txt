@@ -1,0 +1,21 @@
+cmake_minimum_required(VERSION 3.20)
+project(FreeFireADB LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+if(NOT WIN32)
+  message(FATAL_ERROR "Este proyecto esta preparado para Windows/BlueStacks.")
+endif()
+add_executable(FreeFireADB src/main.cpp src/adb_manager.cpp)
+target_include_directories(FreeFireADB PRIVATE include)
+
+# Overlay grafico independiente con entidades ficticias para probar el renderizado.
+add_executable(OverlayDemo WIN32 src/overlay_demo.cpp)
+target_link_libraries(OverlayDemo PRIVATE dwmapi)
+# MinGW necesita -municode para enlazar el punto de entrada wWinMain.
+if(MINGW)
+  target_link_options(OverlayDemo PRIVATE -municode)
+endif()
+if(MSVC)
+  target_compile_options(FreeFireADB PRIVATE /W4 /utf-8)
+  target_compile_definitions(FreeFireADB PRIVATE WIN32_LEAN_AND_MEAN NOMINMAX)
+endif()
