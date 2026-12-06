@@ -1,0 +1,32 @@
+17:22:20.037  === inicio ===
+17:22:20.041  INFO Sin privilegios de administrador. Reintentando elevado...
+17:22:21.322  === inicio ===
+17:22:21.336  OK   BlueStacks abierto (instancia por defecto)
+17:22:21.337  INFO ADB: C:\Program Files\BlueStacks_nxt\HD-Adb.exe
+17:22:28.490  INFO Conectando por ADB...
+17:22:28.532  OK   ADB conectado (emulator-5554)
+17:22:29.384  OK   Juego abierto
+17:22:49.483  OK   root via su
+17:22:49.483  OK   Root via su activo (lectura por bloques)
+17:22:49.585  INFO PID 4068
+17:22:49.679  INFO Base detectada: 0xA7BF6000  ruta: /data/app/com.dts.freefireth-DH9ECpFRFiAu0DaP2sCB8w==/lib/arm/libil2cpp.so
+17:22:49.746  OK   Proceso de 32 bits: valido para estos offsets
+17:22:49.748  OK   Base libil2cpp.so = 0xA7BF6000
+17:22:49.751  ESP iniciado. arch64=False base=0xA7BF6000 reader=0
+17:22:49.775  INFO Overlay en marcha. F1 oculta, F2 recarga, F5 rebusca RVA. Ctrl+C para salir.
+17:24:27.606  === inicio ===
+17:24:27.611  INFO Sin privilegios de administrador. Reintentando elevado...
+17:24:28.898  === inicio ===
+17:24:28.911  OK   BlueStacks abierto (instancia por defecto)
+17:24:28.912  INFO ADB: C:\Program Files\BlueStacks_nxt\HD-Adb.exe
+17:24:34.083  INFO Conectando por ADB...
+17:24:34.124  OK   ADB conectado (emulator-5554)
+17:24:34.953  OK   Juego abierto
+17:24:55.058  OK   root via su
+17:24:55.059  OK   Root via su activo (lectura por bloques)
+17:24:55.168  INFO PID 4068
+17:24:55.252  INFO Base detectada: 0xA7BF6000  ruta: /data/app/com.dts.freefireth-DH9ECpFRFiAu0DaP2sCB8w==/lib/arm/libil2cpp.so
+17:24:55.321  OK   Proceso de 32 bits: valido para estos offsets
+17:24:55.322  OK   Base libil2cpp.so = 0xA7BF6000
+17:24:55.324  ESP iniciado. arch64=False base=0xA7BF6000 reader=0
+17:24:55.347  INFO Overlay en marcha. F1 oculta, F2 recarga, F5 rebusca RVA. Ctrl+C para salir.
