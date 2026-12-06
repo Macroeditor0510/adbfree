@@ -1,4 +1,0 @@
-C:/Users/Alejandro/Downloads/fix/FreeFireADB/build/CMakeFiles/FreeFireADB.dir
-C:/Users/Alejandro/Downloads/fix/FreeFireADB/build/CMakeFiles/OverlayDemo.dir
-C:/Users/Alejandro/Downloads/fix/FreeFireADB/build/CMakeFiles/edit_cache.dir
-C:/Users/Alejandro/Downloads/fix/FreeFireADB/build/CMakeFiles/rebuild_cache.dir
